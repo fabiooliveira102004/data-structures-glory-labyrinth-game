@@ -1,0 +1,67 @@
+{
+  "treasureRoom": "Sala das Sombras",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Oeste",
+        "Entrada Sul"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Oeste",
+          "toRoom": "Sala do Abismo",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala das Sombras",
+          "type": "BLOCK",
+          "value": 2
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Sul",
+        "Sala do Abismo"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Sala do Abismo",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala do Abismo",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala do Abismo",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": true
+        },
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

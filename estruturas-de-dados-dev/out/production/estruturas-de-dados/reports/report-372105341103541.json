@@ -1,0 +1,91 @@
+{
+  "treasureRoom": "Hungaroring",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 2,
+      "path": [
+        "Garage McLaren",
+        "Garage Ferrari",
+        "Garage McLaren"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage McLaren",
+          "toRoom": "Imola",
+          "type": "BLOCK",
+          "value": 1
+        },
+        {
+          "fromRoom": "Garage McLaren",
+          "toRoom": "Zandvoort",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Garage Ferrari",
+          "toRoom": "Monza",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        },
+        {
+          "fromRoom": "Garage McLaren",
+          "toRoom": "Spa",
+          "type": "BLOCK",
+          "value": 2
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Spa",
+          "question": "Qual destas equipas não faz parte das chamadas \u0027Big Four\u0027 atuais da Fórmula 1?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Garage Ferrari",
+        "Garage McLaren",
+        "Garage Ferrari",
+        "Canada",
+        "Garage Ferrari"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Ferrari",
+          "toRoom": "Canada",
+          "type": "BLOCK",
+          "value": 2
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Monza",
+          "question": "O que significa a bandeira vermelha numa corrida de Fórmula 1?",
+          "solved": false
+        },
+        {
+          "roomName": "Monza",
+          "question": "O que significa a bandeira vermelha numa corrida de Fórmula 1?",
+          "solved": false
+        },
+        {
+          "roomName": "Monza",
+          "question": "O que significa a bandeira vermelha numa corrida de Fórmula 1?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Canada"
+        }
+      ]
+    }
+  ]
+}

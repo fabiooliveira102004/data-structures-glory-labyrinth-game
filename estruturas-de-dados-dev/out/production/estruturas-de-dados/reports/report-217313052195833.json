@@ -1,0 +1,104 @@
+{
+  "treasureRoom": "Sala do Coração Antigo",
+  "winner": "dudu",
+  "players": [
+    {
+      "name": "fabio",
+      "livesRemaining": 2,
+      "path": [
+        "Entrada Norte",
+        "Entrada Este"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Sala de Neve",
+          "riddleId": 11,
+          "question": "Num grafo representado por matriz de adjacência, verificar a existência de aresta entre dois vértices é:",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Sala do Arco"
+        }
+      ]
+    },
+    {
+      "name": "dudu",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Este",
+        "Santuário Renascimento",
+        "Sala do Arco",
+        "Sala do Coração Antigo"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Este",
+          "toRoom": "Sala da Pedra",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Santuário Renascimento",
+          "riddleId": 1,
+          "question": "Numa Binary Search Tree não balanceada, qual pode ser a pior complexidade de pesquisa?",
+          "solved": true
+        }
+      ],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Sala do Coração Antigo"
+        }
+      ]
+    },
+    {
+      "name": "pedro",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Oeste"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Oeste",
+          "toRoom": "Galeria Escura",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala das Ruinas",
+          "riddleId": 20,
+          "question": "Qual é a estrutura ideal para implementar o undo/redo de um editor?",
+          "solved": false
+        },
+        {
+          "roomName": "Galeria Escura",
+          "riddleId": 2,
+          "question": "Qual das seguintes árvores garante equilíbrio após cada operação?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala das Ruinas",
+          "riddleId": 20,
+          "question": "Qual é a estrutura ideal para implementar o undo/redo de um editor?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

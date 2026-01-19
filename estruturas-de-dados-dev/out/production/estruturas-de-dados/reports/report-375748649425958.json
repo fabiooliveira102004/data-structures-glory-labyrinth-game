@@ -1,0 +1,96 @@
+{
+  "treasureRoom": "Monaco",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 0,
+      "path": [
+        "Garage Mercedes-AMG",
+        "Garage Red Bull Racing"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Interlagos",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Garage Red Bull Racing",
+          "toRoom": "Baku",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Silverstone",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": false
+        },
+        {
+          "roomName": "Silverstone",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": false
+        },
+        {
+          "roomName": "Silverstone",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 1,
+      "path": [
+        "Garage Red Bull Racing",
+        "Garage Mercedes-AMG",
+        "Garage Red Bull Racing",
+        "Baku"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Abu Dhabi",
+          "type": "MOVE_BACK",
+          "value": 3
+        },
+        {
+          "fromRoom": "Garage Red Bull Racing",
+          "toRoom": "Singapore",
+          "type": "MOVE_BACK",
+          "value": 1
+        },
+        {
+          "fromRoom": "Baku",
+          "toRoom": "Silverstone",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Silverstone",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": false
+        },
+        {
+          "roomName": "Silverstone",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": false
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Baku",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

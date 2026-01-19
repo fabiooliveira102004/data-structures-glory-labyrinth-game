@@ -1,0 +1,54 @@
+{
+  "treasureRoom": "Sala das Ruinas",
+  "winner": "b",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Norte"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Norte",
+          "toRoom": "Salão das Serpentes",
+          "type": "BLOCK",
+          "value": 1
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Oeste",
+        "Sala das Ruinas"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Sala das Ruinas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": true
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "c",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Sul"
+      ],
+      "events": [],
+      "riddles": [],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

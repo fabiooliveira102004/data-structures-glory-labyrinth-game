@@ -1,0 +1,68 @@
+{
+  "treasureRoom": "Austin",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 0,
+      "path": [
+        "Garage Mercedes-AMG",
+        "Abu Dhabi"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Abu Dhabi",
+          "type": "EXTRA_TURN",
+          "value": 0
+        },
+        {
+          "fromRoom": "Abu Dhabi",
+          "toRoom": "Baku",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Abu Dhabi",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": false
+        },
+        {
+          "roomName": "Abu Dhabi",
+          "question": "Em que país se realiza o Grande Prémio de Monza?",
+          "solved": true
+        },
+        {
+          "roomName": "Baku",
+          "question": "Qual piloto tem mais títulos mundiais de Fórmula 1 na história?",
+          "solved": false
+        },
+        {
+          "roomName": "Baku",
+          "question": "Qual piloto tem mais títulos mundiais de Fórmula 1 na história?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 2,
+      "path": [
+        "Garage McLaren"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Spa",
+          "question": "Qual destes fatores não influencia diretamente a estratégia de pit-stop numa corrida?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "rooms": [
+    {
+      "name": "e1",
+      "type": "ENTRY",
+      "x": 100,
+      "y": 150
+    },
+    {
+      "name": "e2",
+      "type": "ENTRY",
+      "x": 500,
+      "y": 550
+    },
+    {
+      "name": "s1",
+      "type": "NORMAL",
+      "x": 200,
+      "y": 250
+    },
+    {
+      "name": "s2",
+      "type": "NORMAL",
+      "x": 350,
+      "y": 500
+    },
+    {
+      "name": "s3",
+      "type": "NORMAL",
+      "x": 450,
+      "y": 400
+    },
+    {
+      "name": "s4",
+      "type": "NORMAL",
+      "x": 500,
+      "y": 700
+    },
+    {
+      "name": "s5",
+      "type": "NORMAL",
+      "x": 100,
+      "y": 300
+    }
+  ],
+  "corridors": [
+    {
+      "from": "e1",
+      "to": "s1"
+    },
+    {
+      "from": "e1",
+      "to": "s3"
+    },
+    {
+      "from": "e2",
+      "to": "s1"
+    },
+    {
+      "from": "e2",
+      "to": "s4"
+    },
+    {
+      "from": "s1",
+      "to": "s2"
+    },
+    {
+      "from": "s2",
+      "to": "s3"
+    },
+    {
+      "from": "s3",
+      "to": "s1"
+    },
+    {
+      "from": "s4",
+      "to": "s2"
+    },
+    {
+      "from": "s3",
+      "to": "s4"
+    },
+    {
+      "from": "s4",
+      "to": "s1"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "treasureRoom": "Sala de Neve",
+  "winner": "b",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Este",
+        "Entrada Norte",
+        "Salão Gelado"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Este",
+          "toRoom": "Sala da Pedra",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        },
+        {
+          "fromRoom": "Entrada Norte",
+          "toRoom": "Salão Gelado",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Salão Gelado"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Norte",
+        "Entrada Este",
+        "Sala da Pedra",
+        "Sala de Neve"
+      ],
+      "events": [],
+      "riddles": [],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Sala da Pedra"
+        },
+        {
+          "roomName": "Sala de Neve"
+        }
+      ]
+    }
+  ]
+}

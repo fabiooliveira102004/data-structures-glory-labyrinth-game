@@ -1,0 +1,62 @@
+{
+  "treasureRoom": "Galeria Antiga",
+  "winner": "pedro",
+  "players": [
+    {
+      "name": "fabio",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Este",
+        "Salão das Chamas"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 17,
+          "question": "Qual estrutura consegue garantir o pior caso O(log n) em inserção, remoção e pesquisa?",
+          "solved": true
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "dudu",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Norte"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Galeria Antiga",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "pedro",
+      "livesRemaining": 3,
+      "path": [
+        "Entrada Sul",
+        "Galeria Antiga"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Galeria Antiga",
+          "riddleId": 3,
+          "question": "Qual algoritmo é mais apropriado para encontrar o caminho mais curto em grafos sem pesos?",
+          "solved": true
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

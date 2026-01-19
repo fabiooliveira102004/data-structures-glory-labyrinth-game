@@ -1,0 +1,43 @@
+{
+  "treasureRoom": "Imola",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 3,
+      "path": [
+        "Garage Mercedes-AMG"
+      ],
+      "events": [],
+      "riddles": [],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Garage McLaren"
+      ],
+      "events": [],
+      "riddles": [],
+      "miniGames": [
+        {
+          "roomName": "Spa",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Spa",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Spa",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

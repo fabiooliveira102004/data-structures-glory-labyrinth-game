@@ -1,0 +1,138 @@
+{
+  "treasureRoom": "Sala das Ruinas",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Sul",
+        "Salão Gelado",
+        "Sala de Neve"
+      ],
+      "events": [
+        {
+          "fromRoom": "Salão Gelado",
+          "toRoom": "Sala de Neve",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        },
+        {
+          "roomName": "Sala das Ruinas",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Salão Gelado"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Norte"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "c",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Este",
+        "Entrada Sul",
+        "Sala das Sombras"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Este",
+          "toRoom": "Salão das Chamas",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Sala das Sombras",
+          "toRoom": "Sala dos Ecos",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": true
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

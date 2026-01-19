@@ -1,0 +1,95 @@
+{
+  "treasureRoom": "Sala do Coração Antigo",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 1,
+      "path": [
+        "Entrada Sul",
+        "Galeria Antiga"
+      ],
+      "events": [],
+      "riddles": [],
+      "miniGames": [
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Galeria Antiga"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Este",
+        "Salão das Chamas"
+      ],
+      "events": [
+        {
+          "fromRoom": "Salão das Chamas",
+          "toRoom": "Sala do Arco",
+          "type": "BLOCK",
+          "value": 2
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala do Arco",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala do Arco",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

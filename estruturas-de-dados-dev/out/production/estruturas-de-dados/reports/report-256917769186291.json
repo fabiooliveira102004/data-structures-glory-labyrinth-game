@@ -1,0 +1,149 @@
+{
+  "treasureRoom": "Sala da Ponte",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Sul",
+        "Entrada Norte",
+        "Entrada Oeste",
+        "Sala do Abismo"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala das Sombras",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Entrada Norte",
+          "toRoom": "Salão Gelado",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Sala do Abismo",
+          "toRoom": "Sala dos Ecos",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [],
+      "miniGames": [
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala dos Ecos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Sala do Abismo"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Norte"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "c",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Oeste",
+        "Salão Gelado",
+        "Entrada Norte",
+        "Salão Gelado",
+        "Sala de Neve",
+        "Entrada Norte",
+        "Salão Gelado",
+        "Sala de Neve"
+      ],
+      "events": [
+        {
+          "fromRoom": "Sala de Neve",
+          "toRoom": "Sala das Ruinas",
+          "type": "MOVE_BACK",
+          "value": 2
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão Gelado",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": true
+        },
+        {
+          "roomName": "Sala das Ruinas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala das Ruinas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

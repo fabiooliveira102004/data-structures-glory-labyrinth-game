@@ -1,0 +1,162 @@
+{
+  "treasureRoom": "Sala do Abismo",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Este",
+        "Entrada Oeste"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Este",
+          "toRoom": "Santuário Renascimento",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Galeria Escura",
+          "toRoom": "Sala do Arco",
+          "type": "MOVE_BACK",
+          "value": 1
+        },
+        {
+          "fromRoom": "Galeria Escura",
+          "toRoom": "Sala das Ruinas",
+          "type": "MOVE_BACK",
+          "value": 1
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala do Abismo",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala da Ponte",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala do Arco",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": []
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Oeste",
+        "Galeria Escura",
+        "Entrada Sul",
+        "Sala das Sombras",
+        "Entrada Sul",
+        "Sala das Sombras",
+        "Entrada Sul"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala da Ponte",
+          "type": "MOVE_BACK",
+          "value": 3
+        },
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala das Sombras",
+          "type": "MOVE_BACK",
+          "value": 1
+        },
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Galeria Antiga",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        },
+        {
+          "fromRoom": "Galeria Escura",
+          "toRoom": "Sala de Neve",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Sala das Sombras",
+          "toRoom": "Sala do Abismo",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala da Ponte",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala do Abismo",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala da Ponte",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Galeria Escura",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Sala das Sombras"
+        }
+      ]
+    },
+    {
+      "name": "c",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Sul"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Santuário Renascimento",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão das Chamas",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "treasureRoom": "Spa",
+  "winner": "bot1",
+  "players": [
+    {
+      "name": "bot1",
+      "livesRemaining": 3,
+      "path": [
+        "Garage Red Bull Racing",
+        "Garage McLaren",
+        "Spa"
+      ],
+      "events": [],
+      "riddles": [
+        {
+          "roomName": "Spa",
+          "question": "O que significa a bandeira vermelha numa corrida de Fórmula 1?",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Silverstone",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": []
+    },
+    {
+      "name": "bot2",
+      "livesRemaining": 3,
+      "path": [
+        "Garage McLaren",
+        "Garage Mercedes-AMG"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage McLaren",
+          "toRoom": "Spa",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "bot3",
+      "livesRemaining": 2,
+      "path": [
+        "Garage Mercedes-AMG",
+        "Garage Red Bull Racing"
+      ],
+      "events": [],
+      "riddles": [],
+      "miniGames": [
+        {
+          "roomName": "Silverstone",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "treasureRoom": "Singapore",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 3,
+      "path": [
+        "Garage McLaren",
+        "Zandvoort",
+        "Garage Mercedes-AMG",
+        "Abu Dhabi",
+        "Interlagos",
+        "Garage Mercedes-AMG",
+        "Interlagos",
+        "Garage Mercedes-AMG",
+        "Abu Dhabi",
+        "Silverstone",
+        "Garage Red Bull Racing"
+      ],
+      "events": [
+        {
+          "fromRoom": "Zandvoort",
+          "toRoom": "Monza",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        },
+        {
+          "fromRoom": "Abu Dhabi",
+          "toRoom": "Silverstone",
+          "type": "BLOCK",
+          "value": 1
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Zandvoort"
+        },
+        {
+          "roomName": "Abu Dhabi"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 0,
+      "path": [
+        "Garage Mercedes-AMG",
+        "Zandvoort",
+        "Garage Mercedes-AMG",
+        "Interlagos",
+        "Abu Dhabi",
+        "Garage Mercedes-AMG",
+        "Abu Dhabi",
+        "Silverstone",
+        "Garage Red Bull Racing"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Interlagos",
+          "type": "EXTRA_TURN",
+          "value": 0
+        },
+        {
+          "fromRoom": "Zandvoort",
+          "toRoom": "Hungaroring",
+          "type": "MOVE_BACK",
+          "value": 3
+        },
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Bahrain",
+          "type": "BLOCK",
+          "value": 1
+        },
+        {
+          "fromRoom": "Interlagos",
+          "toRoom": "Bahrain",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Silverstone",
+          "question": "O que significa a bandeira vermelha numa corrida de Fórmula 1?",
+          "solved": true
+        },
+        {
+          "roomName": "Singapore",
+          "question": "Qual destas equipas não faz parte das chamadas \u0027Big Four\u0027 atuais da Fórmula 1?",
+          "solved": false
+        },
+        {
+          "roomName": "Singapore",
+          "question": "Qual destas equipas não faz parte das chamadas \u0027Big Four\u0027 atuais da Fórmula 1?",
+          "solved": false
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Interlagos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Interlagos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Interlagos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "treasureRoom": "Sala de Neve",
+  "winner": "fabio",
+  "players": [
+    {
+      "name": "fabio",
+      "livesRemaining": 2,
+      "path": [
+        "Entrada Sul",
+        "Sala das Sombras",
+        "Sala do Abismo",
+        "Sala das Sombras",
+        "Salão Gelado",
+        "Entrada Norte",
+        "Salão Gelado",
+        "Entrada Oeste",
+        "Sala das Ruinas",
+        "Sala de Neve"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala da Ponte",
+          "type": "BLOCK",
+          "value": 2
+        },
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala das Sombras",
+          "type": "MOVE_BACK",
+          "value": 2
+        },
+        {
+          "fromRoom": "Sala das Sombras",
+          "toRoom": "Sala da Ponte",
+          "type": "MOVE_BACK",
+          "value": 2
+        },
+        {
+          "fromRoom": "Sala das Sombras",
+          "toRoom": "Santuário Esperanca",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        },
+        {
+          "fromRoom": "Salão Gelado",
+          "toRoom": "Sala de Neve",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 1,
+          "question": "Numa Binary Search Tree não balanceada, qual pode ser a pior complexidade de pesquisa?",
+          "solved": true
+        },
+        {
+          "roomName": "Galeria Escura",
+          "riddleId": 19,
+          "question": "O que acontece quando insertimos elementos ordenados numa Binary Search Tree simples?",
+          "solved": false
+        },
+        {
+          "roomName": "Galeria Escura",
+          "riddleId": 19,
+          "question": "O que acontece quando insertimos elementos ordenados numa Binary Search Tree simples?",
+          "solved": true
+        },
+        {
+          "roomName": "Sala das Ruinas",
+          "riddleId": 18,
+          "question": "Qual algoritmo é mais apropriado para visitar todos os vértices de um grafo em largura?",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Galeria Escura",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": []
+    },
+    {
+      "name": "dudu",
+      "livesRemaining": 2,
+      "path": [
+        "Entrada Oeste",
+        "Sala do Abismo",
+        "Entrada Oeste",
+        "Sala do Abismo",
+        "Sala das Sombras",
+        "Salão Gelado",
+        "Sala das Sombras",
+        "Sala do Abismo",
+        "Entrada Oeste",
+        "Sala do Abismo",
+        "Sala das Sombras",
+        "Sala do Abismo",
+        "Sala das Ruinas"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Oeste",
+          "toRoom": "Galeria Escura",
+          "type": "EXTRA_TURN",
+          "value": 0
+        },
+        {
+          "fromRoom": "Entrada Oeste",
+          "toRoom": "Sala das Ruinas",
+          "type": "MOVE_BACK",
+          "value": 3
+        },
+        {
+          "fromRoom": "Sala do Abismo",
+          "toRoom": "Sala das Sombras",
+          "type": "MOVE_BACK",
+          "value": 3
+        },
+        {
+          "fromRoom": "Entrada Norte",
+          "toRoom": "Salão das Serpentes",
+          "type": "BLOCK",
+          "value": 1
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Galeria Escura",
+          "riddleId": 19,
+          "question": "O que acontece quando insertimos elementos ordenados numa Binary Search Tree simples?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala do Abismo",
+          "riddleId": 0,
+          "question": "Qual é a complexidade temporal média de busca numa HashTable bem distribuída?",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala do Abismo",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": []
+    },
+    {
+      "name": "pedro",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Norte",
+        "Salão Gelado",
+        "Entrada Norte",
+        "Salão Gelado",
+        "Entrada Norte",
+        "Sala das Sombras",
+        "Sala do Abismo",
+        "Entrada Oeste",
+        "Sala do Abismo",
+        "Sala das Sombras"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Norte",
+          "toRoom": "Sala do Arco",
+          "type": "SWAP_POSITIONS",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Salão Gelado",
+          "riddleId": 7,
+          "question": "O que caracteriza uma Tree?",
+          "solved": true
+        },
+        {
+          "roomName": "Santuário Esperanca",
+          "riddleId": 21,
+          "question": "Qual a complexidade típica de BFS num grafo representado por lista de adjacência?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala de Neve",
+          "riddleId": 23,
+          "question": "Qual técnica de hashing trata colisões usando \u0027encadeamento\u0027?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala de Neve",
+          "riddleId": 23,
+          "question": "Qual técnica de hashing trata colisões usando \u0027encadeamento\u0027?",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Sala de Neve",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": []
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "treasureRoom": "Bahrain",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 0,
+      "path": [
+        "Garage McLaren",
+        "Zandvoort",
+        "Red Bull Ring"
+      ],
+      "events": [
+        {
+          "fromRoom": "Zandvoort",
+          "toRoom": "Red Bull Ring",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Red Bull Ring",
+          "question": "Qual piloto tem mais títulos mundiais de Fórmula 1 na história?",
+          "solved": false
+        },
+        {
+          "roomName": "Red Bull Ring",
+          "question": "Qual piloto tem mais títulos mundiais de Fórmula 1 na história?",
+          "solved": false
+        },
+        {
+          "roomName": "Red Bull Ring",
+          "question": "Qual piloto tem mais títulos mundiais de Fórmula 1 na história?",
+          "solved": true
+        }
+      ],
+      "miniGames": [
+        {
+          "roomName": "Bahrain",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Zandvoort"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 2,
+      "path": [
+        "Garage Red Bull Racing",
+        "Baku",
+        "Abu Dhabi",
+        "Interlagos"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Red Bull Racing",
+          "toRoom": "Baku",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [],
+      "miniGames": [
+        {
+          "roomName": "Abu Dhabi",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        },
+        {
+          "roomName": "Interlagos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": false
+        },
+        {
+          "roomName": "Interlagos",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Baku"
+        }
+      ]
+    }
+  ]
+}

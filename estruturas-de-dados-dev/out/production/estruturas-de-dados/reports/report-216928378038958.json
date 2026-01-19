@@ -1,0 +1,147 @@
+{
+  "treasureRoom": "Sala do Coração Antigo",
+  "players": [
+    {
+      "name": "fabio",
+      "livesRemaining": 2,
+      "path": [
+        "Sala de Neve"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Sala das Sombras",
+          "type": "EXTRA_TURN",
+          "value": 0
+        },
+        {
+          "fromRoom": "Entrada Sul",
+          "toRoom": "Galeria Antiga",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 22,
+          "question": "Qual estrutura representa naturalmente níveis de prioridade?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "pedro",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Norte"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Norte",
+          "toRoom": "Salão das Serpentes",
+          "type": "MOVE_BACK",
+          "value": 3
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala do Arco",
+          "riddleId": 12,
+          "question": "Qual a principal desvantagem de uma LinkedList em comparação com um Array?",
+          "solved": false
+        },
+        {
+          "roomName": "Salão das Serpentes",
+          "riddleId": 19,
+          "question": "O que acontece quando insertimos elementos ordenados numa Binary Search Tree simples?",
+          "solved": false
+        },
+        {
+          "roomName": "Sala do Arco",
+          "riddleId": 12,
+          "question": "Qual a principal desvantagem de uma LinkedList em comparação com um Array?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": []
+    },
+    {
+      "name": "dudu",
+      "livesRemaining": 0,
+      "path": [
+        "Entrada Oeste",
+        "Galeria Escura",
+        "Entrada Sul",
+        "Sala das Sombras"
+      ],
+      "events": [
+        {
+          "fromRoom": "Entrada Oeste",
+          "toRoom": "Sala do Abismo",
+          "type": "MOVE_BACK",
+          "value": 1
+        },
+        {
+          "fromRoom": "Sala de Neve",
+          "toRoom": "Sala do Coração Antigo",
+          "type": "SWITCH_POSITION_WITH_PLAYER",
+          "value": 0
+        },
+        {
+          "fromRoom": "Sala das Sombras",
+          "toRoom": "Sala do Abismo",
+          "type": "MOVE_BACK",
+          "value": 3
+        },
+        {
+          "fromRoom": "Sala das Sombras",
+          "toRoom": "Santuário Esperanca",
+          "type": "EXTRA_TURN",
+          "value": 0
+        }
+      ],
+      "riddles": [
+        {
+          "roomName": "Sala de Neve",
+          "riddleId": 24,
+          "question": "Qual estrutura permite percorrer elementos ordenadamente com custo O(n) e manter pesquisas eficientes O(log n)?",
+          "solved": true
+        },
+        {
+          "roomName": "Sala das Sombras",
+          "riddleId": 22,
+          "question": "Qual estrutura representa naturalmente níveis de prioridade?",
+          "solved": true
+        },
+        {
+          "roomName": "Santuário Esperanca",
+          "riddleId": 4,
+          "question": "Qual estrutura é mais indicada para implementar um sistema de prioridades?",
+          "solved": false
+        },
+        {
+          "roomName": "Santuário Esperanca",
+          "riddleId": 4,
+          "question": "Qual estrutura é mais indicada para implementar um sistema de prioridades?",
+          "solved": false
+        },
+        {
+          "roomName": "Santuário Esperanca",
+          "riddleId": 4,
+          "question": "Qual estrutura é mais indicada para implementar um sistema de prioridades?",
+          "solved": false
+        }
+      ],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Galeria Escura"
+        }
+      ]
+    }
+  ]
+}

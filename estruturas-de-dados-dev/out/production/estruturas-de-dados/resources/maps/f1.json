@@ -1,0 +1,97 @@
+{
+  "rooms": [
+    { "name": "Garage Ferrari",   "type": "ENTRY",  "x": 400, "y": -12 },
+    { "name": "Garage Red Bull Racing", "type": "ENTRY",  "x": 400, "y": 612 },
+    { "name": "Garage Mercedes-AMG",    "type": "ENTRY",  "x": 770, "y": 200 },
+    { "name": "Garage McLaren",   "type": "ENTRY",  "x": 52,  "y": 300 },
+
+    { "name": "Monza",        "type": "NORMAL", "x": 400, "y": 84 },
+
+    { "name": "Imola",     "type": "NORMAL", "x": 150, "y": 468 },
+    { "name": "Spa",      "type": "NORMAL", "x": 350, "y": 308 },
+    { "name": "Silverstone",       "type": "NORMAL", "x": 450, "y": 358 },
+    { "name": "Suzuka",       "type": "NORMAL", "x": 600, "y": 348 },
+    { "name": "Interlagos",       "type": "NORMAL", "x": 710, "y": 324 },
+
+    { "name": "Red Bull Ring",        "type": "NORMAL", "x": 350, "y": 210 },
+    { "name": "Monaco", "type": "NORMAL", "x": 450, "y": 265 },
+
+    { "name": "Singapore",    "type": "NORMAL", "x": 320, "y": 460 },
+    { "name": "Baku",      "type": "NORMAL", "x": 480, "y": 480 },
+
+    { "name": "Zandvoort",      "type": "NORMAL", "x": 180, "y": 210 },
+
+    { "name": "Bahrain",    "type": "NORMAL", "x": 600, "y": 210 },
+    { "name": "Canada",        "type": "NORMAL", "x": 540, "y": 120 },
+    { "name": "Hungaroring", "type": "NORMAL", "x": 260, "y": 120 },
+
+    { "name": "Austin",    "type": "NORMAL", "x": 260, "y": 560 },
+    { "name": "Abu Dhabi", "type": "NORMAL", "x": 750, "y": 460 }
+  ],
+
+  "corridors": [
+    { "from": "Garage Ferrari", "to": "Monza" },
+    { "from": "Garage Ferrari", "to": "Canada" },
+    { "from": "Garage Ferrari", "to": "Hungaroring" },
+
+    { "from": "Garage Red Bull Racing",   "to": "Silverstone" },
+    { "from": "Garage Red Bull Racing",   "to": "Singapore" },
+    { "from": "Garage Red Bull Racing",   "to": "Baku" },
+
+    { "from": "Garage Mercedes-AMG",  "to": "Interlagos" },
+    { "from": "Garage Mercedes-AMG",  "to": "Abu Dhabi" },
+
+    { "from": "Garage McLaren", "to": "Imola" },
+    { "from": "Garage McLaren", "to": "Spa" },
+
+    { "from": "Monza",   "to": "Red Bull Ring" },
+    { "from": "Monza",   "to": "Canada" },
+    { "from": "Monza",   "to": "Hungaroring" },
+    { "from": "Monza",   "to": "Zandvoort" },
+    { "from": "Monza",   "to": "Bahrain" },
+
+    { "from": "Canada",        "to": "Red Bull Ring" },
+    { "from": "Canada",        "to": "Bahrain" },
+
+    { "from": "Hungaroring", "to": "Zandvoort" },
+    { "from": "Hungaroring", "to": "Red Bull Ring" },
+
+    { "from": "Zandvoort", "to": "Red Bull Ring" },
+    { "from": "Zandvoort", "to": "Garage McLaren" },
+    { "from": "Zandvoort", "to": "Imola" },
+
+    { "from": "Red Bull Ring",    "to": "Bahrain" },
+    { "from": "Red Bull Ring",    "to": "Monaco" },
+    { "from": "Red Bull Ring",    "to": "Imola" },
+    { "from": "Red Bull Ring",    "to": "Interlagos" },
+
+    { "from": "Bahrain",    "to": "Interlagos" },
+    { "from": "Bahrain",    "to": "Garage Mercedes-AMG" },
+
+    { "from": "Singapore", "to": "Austin" },
+    { "from": "Singapore", "to": "Spa" },
+    { "from": "Singapore", "to": "Silverstone" },
+
+    { "from": "Silverstone",  "to": "Spa" },
+    { "from": "Silverstone",  "to": "Suzuka" },
+    { "from": "Silverstone",  "to": "Abu Dhabi" },
+    { "from": "Silverstone",  "to": "Baku" },
+
+    { "from": "Baku",  "to": "Suzuka" },
+    { "from": "Baku",  "to": "Abu Dhabi" },
+
+    { "from": "Abu Dhabi", "to": "Suzuka" },
+    { "from": "Abu Dhabi", "to": "Interlagos" },
+
+    { "from": "Suzuka",    "to": "Spa" },
+    { "from": "Suzuka",    "to": "Imola" },
+    { "from": "Suzuka",    "to": "Monaco" },
+    { "from": "Suzuka",    "to": "Interlagos" },
+    { "from": "Suzuka",    "to": "Singapore" },
+
+    { "from": "Spa",   "to": "Imola" },
+    { "from": "Spa",   "to": "Austin" },
+
+    { "from": "Monza",   "to": "Monaco" }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "treasureRoom": "Interlagos",
+  "winner": "a",
+  "players": [
+    {
+      "name": "a",
+      "livesRemaining": 3,
+      "path": [
+        "Garage Mercedes-AMG",
+        "Interlagos"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Interlagos",
+          "type": "EXTRA_TURN",
+          "value": 0
+        },
+        {
+          "fromRoom": "Garage Mercedes-AMG",
+          "toRoom": "Bahrain",
+          "type": "BLOCK",
+          "value": 2
+        }
+      ],
+      "riddles": [],
+      "miniGames": [],
+      "levers": [
+        {
+          "roomName": "Interlagos"
+        }
+      ]
+    },
+    {
+      "name": "b",
+      "livesRemaining": 3,
+      "path": [
+        "Garage McLaren",
+        "Zandvoort",
+        "Hungaroring"
+      ],
+      "events": [
+        {
+          "fromRoom": "Garage McLaren",
+          "toRoom": "Spa",
+          "type": "MOVE_BACK",
+          "value": 2
+        }
+      ],
+      "riddles": [],
+      "miniGames": [
+        {
+          "roomName": "Zandvoort",
+          "miniGameName": "Pedra/Papel/Tesoura",
+          "won": true
+        }
+      ],
+      "levers": [
+        {
+          "roomName": "Hungaroring"
+        }
+      ]
+    }
+  ]
+}

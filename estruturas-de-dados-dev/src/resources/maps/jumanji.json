@@ -1,0 +1,97 @@
+{
+  "rooms": [
+    { "name": "Entrada Norte",   "type": "ENTRY",  "x": 400, "y": -12 },
+    { "name": "Entrada Sul",     "type": "ENTRY",  "x": 400, "y": 612 },
+    { "name": "Entrada Este",    "type": "ENTRY",  "x": 770, "y": 200 },
+    { "name": "Entrada Oeste",   "type": "ENTRY",  "x": 52,  "y": 300 },
+
+    { "name": "Sala do Arco",        "type": "NORMAL", "x": 400, "y": 84 },
+
+    { "name": "Sala das Ruinas",     "type": "NORMAL", "x": 150, "y": 468 },
+    { "name": "Sala do Abismo",      "type": "NORMAL", "x": 350, "y": 308 },
+    { "name": "Sala da Ponte",       "type": "NORMAL", "x": 450, "y": 358 },
+    { "name": "Sala dos Ecos",       "type": "NORMAL", "x": 600, "y": 348 },
+    { "name": "Sala da Pedra",       "type": "NORMAL", "x": 710, "y": 324 },
+
+    { "name": "Sala de Neve",        "type": "NORMAL", "x": 350, "y": 210 },
+    { "name": "Sala do Coração Antigo", "type": "NORMAL", "x": 450, "y": 265 },
+
+    { "name": "Sala das Sombras",    "type": "NORMAL", "x": 320, "y": 460 },
+    { "name": "Galeria Antiga",      "type": "NORMAL", "x": 480, "y": 480 },
+
+    { "name": "Galeria Escura",      "type": "NORMAL", "x": 180, "y": 210 },
+
+    { "name": "Salão das Chamas",    "type": "NORMAL", "x": 600, "y": 210 },
+    { "name": "Salão Gelado",        "type": "NORMAL", "x": 540, "y": 120 },
+    { "name": "Salão das Serpentes", "type": "NORMAL", "x": 260, "y": 120 },
+
+    { "name": "Santuário Esperanca",    "type": "NORMAL", "x": 260, "y": 560 },
+    { "name": "Santuário Renascimento", "type": "NORMAL", "x": 750, "y": 460 }
+  ],
+
+  "corridors": [
+    { "from": "Entrada Norte", "to": "Sala do Arco" },
+    { "from": "Entrada Norte", "to": "Salão Gelado" },
+    { "from": "Entrada Norte", "to": "Salão das Serpentes" },
+
+    { "from": "Entrada Sul",   "to": "Sala da Ponte" },
+    { "from": "Entrada Sul",   "to": "Sala das Sombras" },
+    { "from": "Entrada Sul",   "to": "Galeria Antiga" },
+
+    { "from": "Entrada Este",  "to": "Sala da Pedra" },
+    { "from": "Entrada Este",  "to": "Santuário Renascimento" },
+
+    { "from": "Entrada Oeste", "to": "Sala das Ruinas" },
+    { "from": "Entrada Oeste", "to": "Sala do Abismo" },
+
+    { "from": "Sala do Arco",   "to": "Sala de Neve" },
+    { "from": "Sala do Arco",   "to": "Salão Gelado" },
+    { "from": "Sala do Arco",   "to": "Salão das Serpentes" },
+    { "from": "Sala do Arco",   "to": "Galeria Escura" },
+    { "from": "Sala do Arco",   "to": "Salão das Chamas" },
+
+    { "from": "Salão Gelado",        "to": "Sala de Neve" },
+    { "from": "Salão Gelado",        "to": "Salão das Chamas" },
+
+    { "from": "Salão das Serpentes", "to": "Galeria Escura" },
+    { "from": "Salão das Serpentes", "to": "Sala de Neve" },
+
+    { "from": "Galeria Escura", "to": "Sala de Neve" },
+    { "from": "Galeria Escura", "to": "Entrada Oeste" },
+    { "from": "Galeria Escura", "to": "Sala das Ruinas" },
+
+    { "from": "Sala de Neve",    "to": "Salão das Chamas" },
+    { "from": "Sala de Neve",    "to": "Sala do Coração Antigo" },
+    { "from": "Sala de Neve",    "to": "Sala das Ruinas" },
+    { "from": "Sala de Neve",    "to": "Sala da Pedra" },
+
+    { "from": "Salão das Chamas",    "to": "Sala da Pedra" },
+    { "from": "Salão das Chamas",    "to": "Entrada Este" },
+
+    { "from": "Sala das Sombras", "to": "Santuário Esperanca" },
+    { "from": "Sala das Sombras", "to": "Sala do Abismo" },
+    { "from": "Sala das Sombras", "to": "Sala da Ponte" },
+
+    { "from": "Sala da Ponte",  "to": "Sala do Abismo" },
+    { "from": "Sala da Ponte",  "to": "Sala dos Ecos" },
+    { "from": "Sala da Ponte",  "to": "Santuário Renascimento" },
+    { "from": "Sala da Ponte",  "to": "Galeria Antiga" },
+
+    { "from": "Galeria Antiga",  "to": "Sala dos Ecos" },
+    { "from": "Galeria Antiga",  "to": "Santuário Renascimento" },
+
+    { "from": "Santuário Renascimento", "to": "Sala dos Ecos" },
+    { "from": "Santuário Renascimento", "to": "Sala da Pedra" },
+
+    { "from": "Sala dos Ecos",    "to": "Sala do Abismo" },
+    { "from": "Sala dos Ecos",    "to": "Sala das Ruinas" },
+    { "from": "Sala dos Ecos",    "to": "Sala do Coração Antigo" },
+    { "from": "Sala dos Ecos",    "to": "Sala da Pedra" },
+    { "from": "Sala dos Ecos",    "to": "Sala das Sombras" },
+
+    { "from": "Sala do Abismo",   "to": "Sala das Ruinas" },
+    { "from": "Sala do Abismo",   "to": "Santuário Esperanca" },
+
+    { "from": "Sala do Arco",   "to": "Sala do Coração Antigo" }
+  ]
+}

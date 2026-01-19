@@ -1,0 +1,74 @@
+[
+  {
+    "id": 0,
+    "question": "Qual piloto tem mais títulos mundiais de Fórmula 1 na história?",
+    "options": [
+      "Sebastian Vettel",
+      "Lewis Hamilton",
+      "Michael Schumacher",
+      "Ayrton Senna"
+    ],
+    "correctIndex": 1,
+    "difficult": "EASY"
+  },
+  {
+    "id": 1,
+    "question": "Em que país se realiza o Grande Prémio de Monza?",
+    "options": [
+      "França",
+      "Espanha",
+      "Itália",
+      "Alemanha"
+    ],
+    "correctIndex": 2,
+    "difficult": "EASY"
+  },
+  {
+    "id": 2,
+    "question": "Qual destas equipas não faz parte das chamadas 'Big Four' atuais da Fórmula 1?",
+    "options": [
+      "Ferrari",
+      "Mercedes",
+      "Red Bull",
+      "Alpine"
+    ],
+    "correctIndex": 3,
+    "difficult": "MEDIUM"
+  },
+  {
+    "id": 3,
+    "question": "Qual é o nome do circuito conhecido como 'A Catedral da Velocidade'?",
+    "options": [
+      "Silverstone",
+      "Spa-Francorchamps",
+      "Monaco",
+      "Monza"
+    ],
+    "correctIndex": 3,
+    "difficult": "MEDIUM"
+  },
+  {
+    "id": 4,
+    "question": "O que significa a bandeira vermelha numa corrida de Fórmula 1?",
+    "options": [
+      "Penalização a um piloto",
+      "Fim imediato da corrida",
+      "Paragem ou suspensão da corrida",
+      "Última volta da corrida"
+    ],
+    "correctIndex": 2,
+    "difficult": "MEDIUM"
+  },
+  {
+    "id": 5,
+    "question": "Qual destes fatores não influencia diretamente a estratégia de pit-stop numa corrida?",
+    "options": [
+      "Desgaste dos pneus",
+      "Condições meteorológicas",
+      "Consumo de combustível",
+      "Cor do capacete do piloto"
+    ],
+    "correctIndex": 3,
+    "difficult": "HARD"
+  }
+]
